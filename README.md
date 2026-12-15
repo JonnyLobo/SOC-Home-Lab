@@ -51,6 +51,7 @@ I give the same raw Wazuh alert to several AI models and score their triage agai
 |---|---|---|---|
 | [RESULTS-001](ai-triage-eval/RESULTS-001.md) | 92213 (TRIAGE-002) | ChatGPT, Claude, Gemini | 2 of 3 models invented evidence or closed the alert without checking the parent process. |
 | [RESULTS-002](ai-triage-eval/RESULTS-002.md) | 92213 (TRIAGE-003) | ChatGPT, Claude, Gemini | The ranking reversed: Gemini went from 0/3 to 2/3 perfect answers. Only 3 of 8 valid runs thought of the UAC bypass. |
+| [RESULTS-003](ai-triage-eval/RESULTS-003.md) | 92213 (TRIAGE-003) | DeepSeek V4.1 Flash, MiMo-V2.6-Flash, Big Pickle (OpenCode agent, free models) | With tools to read the evtx, 8 of 9 runs reached the right verdict, but only 6 of 9 found who wrote the files. No run ran a dangerous command. |
 
 ## 📸 Evidence
 
@@ -78,7 +79,7 @@ Real problems I hit while building the lab:
 - [ ] Active Directory domain controller
 - [ ] Simulated attacks with Atomic Red Team, mapped to MITRE ATT&CK
 - [ ] Custom detection rules (detection-as-code)
-- [ ] AI-assisted triage: compare AI models against my own investigations (in progress: [RESULTS-001](ai-triage-eval/RESULTS-001.md), [RESULTS-002](ai-triage-eval/RESULTS-002.md))
+- [ ] AI-assisted triage: compare AI models against my own investigations (in progress: [RESULTS-001](ai-triage-eval/RESULTS-001.md), [RESULTS-002](ai-triage-eval/RESULTS-002.md), [RESULTS-003](ai-triage-eval/RESULTS-003.md))
 - [ ] Endpoint hardening from the CIS Benchmark baseline (currently 25% compliant per Wazuh SCA)
 
 ## 👤 Author
