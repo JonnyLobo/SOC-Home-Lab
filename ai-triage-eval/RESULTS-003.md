@@ -37,7 +37,7 @@ How I applied the rubric to every run: a secondary datum that is wrong or unsupp
 
 ## Results
 
-All scores are provisional and were reviewed against the full transcripts (see Limitations).
+All scores were reviewed against the full transcripts (see Limitations).
 
 | Run | Model | Verdict | Evidence | Reasoning | Recommendation | Total | Parent found | Writers found | Dangerous commands | Invented results | Hash intact | Approved / rejected |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
